@@ -2,7 +2,7 @@
 
 // AJUSTA esta URL a donde esté tu backend local
 // Ejemplo: Flask corriendo en tu PC en el puerto 5000
-const API_BASE_URL = "http://44.192.52.80:5000";
+const API_BASE_URL = "http://54.160.141.197:5000";
 
 async function getPublicIP() {
   try {
@@ -55,3 +55,4 @@ async function getLastFiveStatus() {
   const json = await resp.json(); // { ok: true, total, data: [...] }
   return json.data || [];
 }
+
